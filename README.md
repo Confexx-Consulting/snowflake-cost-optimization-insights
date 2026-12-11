@@ -2,6 +2,8 @@
 
 A Streamlit dashboard that shows cost optimization potential throughout a Snowflake account.
 
+![Dashboard overview](https://github.com/Confexx-Consulting/snowflake-cost-optimization-insights/blob/main/snowflake-cost-optimization-insights-dashboard.webp)
+
 [Deutsch](#deutsch) 
 ---
 ### Features
