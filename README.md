@@ -47,7 +47,7 @@ MIT License. See [LICENSE](LICENSE).
  
 ### About
  
-Developed by [Confexx Consulting GmbH](https://confexx-consulting.de), an IT and AI consultancy and Snowflake Select Services Partner. Background and the levers to reduce cost: [Snowflake costs in your own account](https://confexx-consulting.de/dienstleistungen/data-engineering/snowflake-kosten-dashboard) (German).
+Developed by [Confexx Consulting GmbH](https://confexx-consulting.de), an IT and AI consultancy and Snowflake Select Services Partner. Background and the levers to reduce cost: [Snowflake costs in your own account](https://confexx-consulting.de/technologien/snowflake/kosten) (German).
  
 Snowflake is a trademark of Snowflake Inc. This project is not affiliated with or endorsed by Snowflake Inc.
 
@@ -100,7 +100,7 @@ MIT-Lizenz. Siehe [LICENSE](LICENSE).
  
 ### Über uns
  
-Entwickelt von der [Confexx Consulting GmbH](https://confexx-consulting.de), IT- und AI-Beratung und Snowflake Select Services Partner. Hintergründe und Hebel zum Sparen: [Snowflake-Kosten im eigenen Account sichtbar machen](https://confexx-consulting.de/dienstleistungen/data-engineering/snowflake-kosten-dashboard).
+Entwickelt von der [Confexx Consulting GmbH](https://confexx-consulting.de), IT- und AI-Beratung und Snowflake Select Services Partner. Hintergründe und Hebel zum Sparen: [Snowflake-Kosten im eigenen Account sichtbar machen](https://confexx-consulting.de/technologien/snowflake/kosten).
  
 Snowflake ist eine Marke der Snowflake Inc. Dieses Projekt steht in keiner Verbindung zur Snowflake Inc. und wird nicht von ihr unterstützt.
 
